@@ -1,0 +1,15 @@
+C:\Users\Tviy Device\Downloads\Vafelka\Vafelka\bin\Debug\net9.0\Vafelka.exe
+C:\Users\Tviy Device\Downloads\Vafelka\Vafelka\bin\Debug\net9.0\Vafelka.deps.json
+C:\Users\Tviy Device\Downloads\Vafelka\Vafelka\bin\Debug\net9.0\Vafelka.runtimeconfig.json
+C:\Users\Tviy Device\Downloads\Vafelka\Vafelka\bin\Debug\net9.0\Vafelka.dll
+C:\Users\Tviy Device\Downloads\Vafelka\Vafelka\bin\Debug\net9.0\Vafelka.pdb
+C:\Users\Tviy Device\Downloads\Vafelka\Vafelka\obj\Debug\net9.0\Vafelka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tviy Device\Downloads\Vafelka\Vafelka\obj\Debug\net9.0\Vafelka.AssemblyInfoInputs.cache
+C:\Users\Tviy Device\Downloads\Vafelka\Vafelka\obj\Debug\net9.0\Vafelka.AssemblyInfo.cs
+C:\Users\Tviy Device\Downloads\Vafelka\Vafelka\obj\Debug\net9.0\Vafelka.csproj.CoreCompileInputs.cache
+C:\Users\Tviy Device\Downloads\Vafelka\Vafelka\obj\Debug\net9.0\Vafelka.sourcelink.json
+C:\Users\Tviy Device\Downloads\Vafelka\Vafelka\obj\Debug\net9.0\Vafelka.dll
+C:\Users\Tviy Device\Downloads\Vafelka\Vafelka\obj\Debug\net9.0\refint\Vafelka.dll
+C:\Users\Tviy Device\Downloads\Vafelka\Vafelka\obj\Debug\net9.0\Vafelka.pdb
+C:\Users\Tviy Device\Downloads\Vafelka\Vafelka\obj\Debug\net9.0\Vafelka.genruntimeconfig.cache
+C:\Users\Tviy Device\Downloads\Vafelka\Vafelka\obj\Debug\net9.0\ref\Vafelka.dll
